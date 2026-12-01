@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://tenor.com/tr/view/cat-drooling-drooling-cat-cat-drool-cat-saliva-saliva-cat-gif-11295375924483821943">
+    <img src="https://media1.tenor.com/m/nME8js9bkXcAAAAC/cat-drooling-drooling-cat.gif" width="360" alt="Drooling cat at a laptop" />
+  </a>
+</p>
+
 # Hi, I'm Ozan Honça
 
 **Computer Engineering student · Curious about technology · Learning by building**
